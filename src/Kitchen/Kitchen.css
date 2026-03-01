@@ -1,0 +1,28 @@
+
+div {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+div {
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+
+img {
+  width: 500px;
+  height: auto;
+  display: block;
+}
+
+
+button {
+  padding: 5px 10px;
+  background-color: green;
+  color: white;
+  border: none;
+}
+.kitchen{
+  background: linear-gradient(to right, #ec5353, #878787  );
+}

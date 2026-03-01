@@ -1,0 +1,32 @@
+.about{
+    background: linear-gradient(to right, #d677b3, #d2dd55);
+}
+img {
+  margin-top: 15px;
+  width: 900px;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  padding: 5px;
+}
+.images {
+  display: flex;
+  gap: 15px;
+  margin-left: 70px;
+  margin-bottom: 20px;
+}
+
+.img3 {
+  width: 320px;
+  height: auto;
+}
+
+.img4 {
+  width: 320px;
+  height: auto;
+}
+.img5 {
+  width: 320px;
+  height: auto;
+}
+
